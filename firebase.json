@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mobileappcicis",
+          "configurations": {
+            "android": "1:558103395888:android:974e3c551714b9db2e77f5",
+            "ios": "1:558103395888:ios:f6ddfbf80110f89c2e77f5",
+            "macos": "1:558103395888:ios:f6ddfbf80110f89c2e77f5",
+            "web": "1:558103395888:web:f30a630d573989772e77f5",
+            "windows": "1:558103395888:web:1ccc00a002de853e2e77f5"
+          }
+        }
+      },
+      "android": {
+        "default": {
+          "projectId": "mobileappcicis",
+          "appId": "1:558103395888:android:974e3c551714b9db2e77f5",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    }
+  }
+}

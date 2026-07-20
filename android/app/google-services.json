@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "558103395888",
+    "project_id": "mobileappcicis",
+    "storage_bucket": "mobileappcicis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558103395888:android:974e3c551714b9db2e77f5",
+        "android_client_info": {
+          "package_name": "com.example.cicseventmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoOKz_7ehg9OaG3XmcpZU2CIkWCLVRIn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
